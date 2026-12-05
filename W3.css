@@ -1,0 +1,636 @@
+.header-par-div {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+.logo-style {
+  height: 150px;
+  width: 100px;
+}
+.nav-div-style {
+  display: flex;
+}
+
+.li-st {
+  list-style-type: none;
+  color: black;
+  border: 0px;
+  text-decoration: none;
+}
+.inp-st {
+  width: 100%;
+  height: 2rem;
+  padding: 8px;
+  margin-bottom: 1rem;
+  border-radius: 2rem;
+  outline: none;
+  border: 3px solid rgb(222, 226, 230);
+}
+.dre-dot {
+  margin: 0px;
+  padding: 0px;
+}
+.us-style {
+  background-color: white;
+  border: none;
+  border-radius: 3rem;
+  align-items: center;
+}
+.but-div {
+  background-color: black;
+  display: flex;
+  overflow-x: scroll;
+}
+.b-style {
+  background-color: black;
+  color: white;
+  border: none;
+}
+.section-1 {
+  background-color: rgb(40, 42, 53);
+  color: antiquewhite;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.sect1-div {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 5rem;
+  margin-left: 125.5px;
+  margin-right: 125.5px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+.h1-tag {
+  color: rgb(255, 255, 255);
+  font-size: 62px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-align: left;
+  font-family: Source Sans Pro sans-serif;
+}
+.h2-tag {
+  color: rgb(255, 255, 255);
+  font-size: 21px;
+  font-family: Source Sans Pro "Segoe UI" sans-serif;
+  text-align: left;
+}
+.h3-tag {
+  color: rgb(255, 244, 163);
+  font-weight: 700;
+  font-size: 21px;
+  margin-bottom: 20px;
+  font-family: Source Sans Pro "Segoe UI" sans-serif;
+  text-align: left;
+}
+.h-tag {
+  color: rgb(201, 205, 214);
+  font-size: 16px;
+  font-family: Source Sans Pro "Segoe UI" sans-serif;
+  margin-bottom: 8px;
+  max-width: 520px;
+  text-align: left;
+}
+.ul-style-div {
+  max-width: 440px;
+  justify-content: left;
+}
+.ul-style {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: left;
+  column-gap: 32px;
+  row-gap: 6px;
+}
+.li-style {
+  color: rgb(255, 255, 255);
+  font-size: 15px;
+  font-family: Source Sans Pro "Segoe UI" sans-serif;
+  list-style-type: none;
+  padding-left: 24px;
+}
+.p-style {
+  font-size: 14px;
+  font-family: Source Sans Pro "Segoe UI" sans-serif;
+  margin-top: 14px;
+  text-align: left;
+  color: rgb(170, 170, 187);
+}
+.section-2 {
+  background-color: aliceblue;
+  margin-left: 115.5px;
+  margin-right: 115.5px;
+  padding-right: 28px;
+  padding-left: 28px;
+  height: 585.719px;
+}
+.sect2-div {
+  background-color: rgb(232, 246, 239);
+  padding-left: 60px;
+  padding-right: 60px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  border-radius: 24px;
+  height: 489.719px;
+  display: grid;
+  grid-template-columns: 75% 25%;
+  column-gap: 40px;
+  row-gap: 40px;
+}
+.f-h1-st {
+  color: rgb(29, 106, 74);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  display: block;
+  width: 674px;
+  text-align: left;
+}
+.h2-st {
+  color: rgb(22, 24, 29);
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  width: 674px;
+  text-align: left;
+}
+.p-sect-2 {
+  color: rgb(59, 68, 80);
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  margin-top: 16px;
+  max-width: 460px;
+  text-align: left;
+}
+.hi-famni {
+  border: 0.5rem black solid;
+  border-radius: 24px;
+}
+.section-3 {
+  background-color: rgb(245, 245, 247);
+}
+.sect3-div {
+  margin-left: 115.5px;
+  margin-right: 115.5px;
+  padding-right: 28px;
+  padding-left: 28px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  justify-content: center;
+}
+.h-div {
+  margin-left: 212px;
+  margin-right: 212px;
+}
+.h-f-sect-3 {
+  color: rgb(4, 170, 109);
+  display: block;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.h-s-sect-3 {
+  color: rgb(22, 24, 29);
+  display: block;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  text-align: center;
+}
+.p-sect3 {
+  display: block;
+  margin-left: 40px;
+  margin-right: 40px;
+  margin-top: 16px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  text-align: center;
+  color: rgb(110, 110, 115);
+}
+.course-div {
+  display: flex;
+  overflow-x: scroll;
+  column-gap: 15px;
+}
+.course-buttton {
+  background-color: rgb(255, 255, 255);
+  justify-content: center;
+  padding-left: 18px;
+  padding-right: 18px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 24px;
+  color: rgb(22, 24, 29);
+}
+.course-buttton1 {
+  background-color: rgba(10, 10, 10, 0.945);
+  justify-content: center;
+  padding-left: 18px;
+  padding-right: 18px;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 24px;
+  color: rgb(221, 222, 226);
+}
+.xamp-style {
+  margin-right: 212px;
+  margin-left: 212px;
+  margin-top: 26px;
+  /* max-width: 640px; */
+  display: flex;
+  justify-content: center;
+}
+.lst-but-div {
+  column-gap: 1rem;
+  display: flex;
+  justify-content: center;
+  margin-right: 212px;
+  margin-left: 212px;
+  margin-top: 24px;
+}
+.lst-but {
+  justify-content: center;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  padding-left: 24px;
+  padding-right: 24px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: rgb(22, 24, 29);
+  background-color: rgb(255, 255, 255);
+  border-radius: 8px;
+}
+.lst-but:hover {
+  background-color: rgb(245, 245, 247);
+  border: 1px solid;
+}
+.l-style {
+  font-size: 26px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  color: rgb(22, 24, 29);
+  margin-top: 80px;
+  width: 1064px;
+}
+.box-div {
+  display: grid;
+  grid-template-columns: 254px 254px 254px 254px;
+  row-gap: 16px;
+  column-gap: 40px;
+  margin-top: 22px;
+}
+
+.box1-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box1-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box2-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box2-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box3-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box3-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box4-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box4-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box5-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box5-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box6-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box6-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box7-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box7-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box8-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box8-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box9-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box9-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box10-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box10-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box11-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box11-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box12-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box12-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box13-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box13-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box14-st {
+  background-color: rgb(255, 255, 255);
+  width: 274px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box14-st:hover {
+  background-color: rgb(255, 255, 255);
+}
+.box15-st {
+  background-color: rgb(255, 255, 255);
+  width: 568px;
+  height: 189px;
+  border-radius: 22px;
+  border: 1px solid rgb(228, 228, 233);
+  box-sizing: border-box;
+  padding-left: 22px;
+  padding-right: 22px;
+  padding-bottom: 26px;
+  padding-top: 28px;
+  text-align: center;
+}
+.box15-st:hover {
+  background-color: rgb(243, 237, 237);
+}
+.box-p-tag {
+  display: block;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 13.5px;
+  text-align: center;
+  color: rgb(110, 110, 115);
+  margin-top: 6px;
+  margin-bottom: 0px;
+  padding: none;
+}
+.box-h-tag {
+  display: block;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  text-align: center;
+  color: rgb(22, 24, 29);
+  margin-top: 0px;
+  margin-bottom: 0px;
+  text-align: center;
+  padding: none;
+}
+.box-button {
+  background-color: rgb(255, 255, 255);
+  border: none;
+  cursor: pointer;
+}
+.box-button:hover {
+  background-color: rgb(255, 255, 255);
+}
+.section-4 {
+  margin-left: 115.5px;
+  margin-right: 115.5px;
+  padding-right: 28px;
+  padding-left: 28px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+.sect4-div {
+  background-color: rgb(232, 246, 239);
+  padding-left: 60px;
+  padding-right: 60px;
+  padding-top: 56px;
+  padding-bottom: 56px;
+  border-radius: 24px;
+  display: flex;
+  justify-content: center;
+  column-gap: 60px;
+  row-gap: 60px;
+}
+.h-4 {
+  font-size: 13px;
+  font-weight: 700;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  letter-spacing: 2-5px;
+  text-transform: uppercase;
+  color: rgb(4, 170, 109);
+  display: block;
+}
+.h2-4 {
+  display: block;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+  color: rgb(22, 24, 29);
+}
+.p-tag4 {
+  margin-top: 18px;
+  max-width: 480px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  color: rgb(63, 74, 69);
+}
+.mark-st {
+  color: rgb(4, 170, 109);
+}
+.ul-div {
+  list-style-type: none;
+}
+.g-style {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 30px;
+  max-width: 520px;
+  column-gap: 11px;
+  row-gap: 11spx;
+}
+.li-style2 {
+  font-size: 16px;
+  font-weight: 600;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  color: rgb(22, 24, 29);
+}
+.p-tag4 {
+}

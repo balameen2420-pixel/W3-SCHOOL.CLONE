@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Section oone styling */
+/* section 1 styling */
+.section-1 {
+  background-color: rgb(9, 10, 9);
+}
+
+.sub_sect-1 {
+  max-width: 1280px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.li-second {
+  padding-right: 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.li {
+  display: inline;
+  color: #f2f4f7;
+  /* margin-right: 1rem; */
+}
+button {
+  background-color: #f77700;
+  color: rgb(226, 219, 217);
+  font-size: 2rem;
+  padding: 0.55rem;
+}
+.in-claude {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+.claude-2-style {
+  /* background-color: pink; */
+  padding: 6rem 2rem;
+  position: relative;
+}
+.rovo-div-style {
+  position: relative;
+  padding: 6rem 2rem;
+}
+
+.rovo-div-style-image {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+.rovo2-div-style-image {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.claude-1-style {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* align-items: center; */
+}
+
+.section-2 {
+  background: linear-gradient(90deg, #efd7c6 50%, #f2f4f7 50%);
+}
+.section-3 {
+  background-color: rgb(12, 17, 29);
+}
+.sub-par-div3 {
+  max-width: 1280px;
+  padding-bottom: 96px;
+  padding-top: 96px;
+  padding-left: 64px;
+  padding-right: 64px;
+  margin-left: 35.5px;
+  margin-right: 35.5px;
+}
+.sub-sect-3 {
+  color: rgb(246, 213, 182);
+  font-size: 52px;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.5px;
+  display: block;
+  max-width: 896px;
+}
+.p-section {
+  color: white;
+  font-size: 24px;
+  max-width: 576px;
+}
+.section-4 {
+  background-color: rgb(255, 255, 255);
+}
+.sub-par-div4 {
+  max-width: 1280px;
+  padding-bottom: 96px;
+  padding-top: 96px;
+  padding-left: 64px;
+  padding-right: 64px;
+  margin-left: 35.5px;
+  margin-right: 35.5px;
+}
+.sub-sect-4 {
+  font-size: 3rem;
+  font-size: 46px;
+  margin-bottom: 24px;
+  margin-top: 24px;
+  width: 512px;
+}
+.enclosed_line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.line-1 {
+  width: 20px;
+  height: 4px;
+  background: #008daf;
+}
+.p-sect-4 {
+  color: #1d2939;
+  font-size: 1rem;
+}
+
+.section-5 {
+  background-color: whitesmoke;
+}
+.sub-par-div5 {
+  max-width: 100%;
+  padding-bottom: 96px;
+  padding-top: 96px;
+  padding-left: 64px;
+  padding-right: 64px;
+  margin-left: 35.5px;
+  margin-right: 35.5px;
+}
+.sub-sect-5 {
+  font-size: 46px;
+  margin-bottom: 5rem;
+  margin-top: 1.5rem;
+  max-width: 576px;
+  display: flex;
+  flex-direction: column;
+}
+.section-6 {
+  background-color: orange;
+}
+.sub-par-div6 {
+  max-width: 1280px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.sub-sect-6 {
+  color: aliceblue;
+  font-size: 2rem;
+}
+.section-7 {
+  background-color: orange;
+
+  button {
+    size: 0rem;
+    font-size: 1rem;
+  }
+  button {
+    background-color: white;
+    color: black;
+  }
+  display: flex;
+}
+.sub-par-div7 {
+  max-width: 1280px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.sub-sect-7 {
+  font-size: 594x240px;
+}
+.sub2-sect-7 {
+  font-size: 594x240pxrem;
+}
+
+.section-8 {
+  background-color: aliceblue;
+}
+.sub-par-div8 {
+  max-width: 1280px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+.sub-sect-8 {
+  color: rgb(10, 9, 10);
+  font-size: 46px;
+  text-align: center;
+}
+.sect-9 {
+  background-color: rgb(2, 6, 23);
+}
+.div-sect-9 {
+  max-width: 1280px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  padding-left: 64px;
+  padding-right: 64px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.sub-sect-9 {
+  color: rgb(203, 213, 225);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.35px;
+}
+.sub2-sect-9 {
+  color: white;
+  font-size: 4rem;
+  font-family:
+    Merriweather,
+    ui-serif,
+    Georgia,
+    Cambria,
+    Times New Roman,
+    Times,
+    serif;
+  font-size: 48px;
+  max-width: 576px;
+}

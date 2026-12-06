@@ -581,6 +581,7 @@
   padding-left: 60px;
   padding-right: 60px;
   padding-top: 56px;
+  height: 463.594px;
   padding-bottom: 56px;
   border-radius: 24px;
   display: flex;
@@ -633,4 +634,84 @@
   color: rgb(22, 24, 29);
 }
 .p-tag4 {
+}
+.form-st {
+  background-color: rgb(255, 255, 255);
+  padding-left: 34px;
+  padding-right: 34px;
+  padding-bottom: 32px;
+  padding-top: 38px;
+  width: 380px;
+  border-radius: 18px;
+  height: 330.438px;
+}
+.babore-img {
+  position: sticky;
+  bottom: 100%;
+  left: 100%;
+}
+.h3-form-st {
+  font-size: 21px;
+  font-weight: 700;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  color: rgb(22, 24, 29);
+  text-align: center;
+  width: 312px;
+}
+.p-form-st {
+  width: 312px;
+  font-size: 14.5px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  color: rgb(110, 110, 115);
+  text-align: center;
+  margin-top: 8px;
+}
+.form-button {
+  font-size: 16px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  padding-top: 13px;
+  padding-bottom: 13px;
+  width: 312px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+  color: rgb(22, 24, 29);
+  cursor: pointer;
+  border-radius: 12px;
+  font-weight: 600;
+  border: 1px solid rgb(228, 228, 233);
+}
+.or-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  gap: 0.5rem;
+  padding: none;
+  row-gap: 0px;
+}
+.line-div {
+  width: 100%;
+  height: 1px;
+  background-color: rgb(228, 228, 233);
+}
+.form-2-button {
+  font-size: 16px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0px;
+  padding-top: 13px;
+  padding-bottom: 13px;
+  width: 312px;
+  font-family: W3HomeSSans, "Segoe UI", system-ui, Helvetica, Arial, sans-serif;
+  text-align: center;
+  background-color: rgb(22, 24, 29);
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  border-radius: 12px;
+  font-weight: 600;
+  border: 1px solid rgb(228, 228, 233);
 }

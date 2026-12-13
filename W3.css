@@ -1064,3 +1064,36 @@
   width: 940px;
   margin: auto;
 }
+.P2-hea {
+  color: rgb(221, 221, 221);
+  font-size: 12px;
+  font-family: "Source Sans Pro", sans-serif;
+  cursor: pointer;
+  text-decoration: none;
+  border-bottom: 1px solid rgb(221, 221, 221);
+}
+.P2-hea:hover {
+  border-bottom: 1px solid rgb(255, 244, 163);
+  color: rgb(255, 244, 163);
+}
+.fbc-div {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 10px;
+  padding-top: 60px;
+  padding-right: 40px;
+  padding-left: 40px;
+}
+.fbc-style {
+  margin-right: 10px;
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 15px;
+  text-align: center;
+  color: rgb(221, 221, 221);
+  cursor: pointer;
+  text-decoration: none;
+}
+.fbc-style:hover {
+  color: rgb(255, 244, 163);
+  border-bottom: 1px solid rgb(255, 244, 163);
+}

@@ -58,6 +58,7 @@
   border: none;
   border-radius: 3rem;
   align-items: center;
+  cursor: pointer;
 }
 .but-div {
   background-color: black;
